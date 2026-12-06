@@ -1,0 +1,20 @@
+{
+  "name": "csv23",
+  "package": "csv23",
+  "version": "1.0.0",
+  "title": "مكتبة csv23 — مكتبة csv23 للغة APL للغة APL",
+  "description": "مكتبة csv23 للغة APL. كلمات عربية للغة APL تلف حزمة csv23.",
+  "entry": "csv23_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "csv23"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "csv23"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-csv23"
+}
