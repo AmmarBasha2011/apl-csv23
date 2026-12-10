@@ -3,7 +3,7 @@
  "package": "csv23",
  "version": "1.0.0",
  "title": "مكتبة csv23 للغة APL",
- "description": "مكتبة csv23 للغة APL. كلمات عربية للغة APL تلف حزمة csv23.",
+ "description": "قراءة وكتابة CSV بترميز يونيكود بأسماء عربية: فتح الملفات وتعريف اللهجات.",
  "entry": "csv23_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
